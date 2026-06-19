@@ -1,0 +1,96 @@
+*{
+    padding :0;
+    margin:0;
+    color:white;
+    font-family: k
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+    background-image:linear-gradient(to bottom  ,rgba(6, 6, 78, 0.969)40%, rgba(73, 4, 4, 0.966));
+    width:100%;
+    height:100vh;
+}
+nav{
+    background: url(stars1.png);
+}
+
+ul{
+    width: 17%;
+    height: 100vh;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    margin: auto;
+
+}
+li a{
+    padding: 10px 30px;
+    background-color: blue;
+    border-radius: 30px;
+    margin-bottom:20px ;
+    transition: 0.5s;
+    
+}
+
+a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 25px;
+    color:white;
+    letter-spacing:3px;
+    font-weight: 700;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+}
+ul:hover li a{
+    opacity: 0;
+}
+    
+ul li a:hover{
+    transform: scale(1.5);
+    background-color: blueviolet;
+    opacity: 1;
+}
+ul li:after{
+    position: absolute;
+    content: attr(data-text);
+    left: 50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+    font-size: 80px;
+    font-weight: 900;
+    text-transform: uppercase;
+    opacity:0 ;
+    letter-spacing: 50px;
+    pointer-events: none;
+        transition: 0.5s;
+
+}
+ul li:hover:after{
+    opacity: .5;
+    letter-spacing: 2px;
+    
+}
+ul li::before{
+    content: "";
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,90%);
+    width: 180px;
+    height: 80px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.803);
+    border-radius:50%;
+    box-shadow:0 0 150px rgb(255, 162, 128);
+    opacity: 0;
+    transition: .5s;
+}
+ul li:hover::before{
+    opacity: .7;
+    width: 80px;
+}
